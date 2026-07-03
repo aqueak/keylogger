@@ -2,7 +2,7 @@
 """
 Created on Sat Dec 23 13:34:27 2023
 
-@author: FURKAN
+@author: Aqueak
 """
 
 from pynput.keyboard import Key, Listener
